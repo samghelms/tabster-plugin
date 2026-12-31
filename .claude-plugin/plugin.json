@@ -1,0 +1,11 @@
+{
+  "name": "tabster",
+  "displayName": "Tabster",
+  "version": "1.0.0",
+  "description": "Split a bill by who had what. Show Claude a receipt photo or say what was ordered, get an interactive receipt in the chat, and share a link so friends can pay you back. Friends don't need an account.",
+  "author": { "name": "Tabster", "url": "https://tabster.ai" },
+  "homepage": "https://tabster.ai/connect",
+  "privacyPolicyUrl": "https://tabster.ai/privacy",
+  "license": "MIT",
+  "keywords": ["split bill", "receipt", "who owes what", "roommates", "trips", "tip", "venmo"]
+}
